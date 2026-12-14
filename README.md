@@ -1,7 +1,7 @@
 <img src="./header.svg" width="100%" alt="Kauan Bertalha · Software Engineer · C# e .NET" />
 
 <p align="center">
-  <a href="https://berkhz.github.io/MyPortfolio/"><b>Portfólio ↗</b></a>　·　
+  <a href="https://khrawk.github.io/MyPortfolio/"><b>Portfólio ↗</b></a>　·　
   <a href="https://www.linkedin.com/in/kauanbertalha/"><b>LinkedIn ↗</b></a>　·　
   <a href="mailto:kauan.bertalha@icloud.com"><b>E-mail ↗</b></a>
 </p>
@@ -19,7 +19,7 @@ I'm a software engineer focused on C# and .NET. I founded Khrawk Labs, where I b
 
 ## Atividade no GitHub
 
-<a href="https://github.com/Berkhz?tab=overview"><img width="100%" src="https://raw.githubusercontent.com/Berkhz/Berkhz/output/activity.svg" alt="Commits, contribuições, pull requests, revisões e maior sequência nos últimos 12 meses. Uma cobrinha percorre os dias ativos." /></a>
+<a href="https://github.com/khrawk?tab=overview"><img width="100%" src="https://raw.githubusercontent.com/khrawk/khrawk/output/activity.svg" alt="Commits, contribuições, pull requests, revisões e maior sequência nos últimos 12 meses. Uma cobrinha percorre os dias ativos." /></a>
 
 ## Projetos da Khrawk Labs
 
@@ -30,6 +30,6 @@ I'm a software engineer focused on C# and .NET. I founded Khrawk Labs, where I b
 
 ## Código público
 
-- **[Micro-ondas digital](https://github.com/Berkhz/microondas)** · Separação entre interface e regras de negócio em .NET.
-- **[CSharp](https://github.com/Berkhz/CSharp)** · Exemplos e desafios para praticar os fundamentos de C#.
-- **[Portfólio bilíngue](https://github.com/Berkhz/MyPortfolio)** · HTML, CSS e JavaScript com preferências de idioma e tema persistentes.
+- **[Micro-ondas digital](https://github.com/khrawk/microondas)** · Separação entre interface e regras de negócio em .NET.
+- **[CSharp](https://github.com/khrawk/CSharp)** · Exemplos e desafios para praticar os fundamentos de C#.
+- **[Portfólio bilíngue](https://github.com/khrawk/MyPortfolio)** · HTML, CSS e JavaScript com preferências de idioma e tema persistentes.

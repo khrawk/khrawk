@@ -2,7 +2,7 @@ import {writeFileSync} from 'node:fs'
 const response = await fetch('https://api.github.com/graphql', {
   method:'POST',
   headers:{Authorization:'Bearer '+process.env.GH_TOKEN,'Content-Type':'application/json'},
-  body:JSON.stringify({query:`query { user(login:"Berkhz") { contributionsCollection {
+  body:JSON.stringify({query:`query { user(login:"khrawk") { contributionsCollection {
     totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions
     contributionCalendar { totalContributions weeks { contributionDays { date weekday contributionCount contributionLevel } } }
   } } }`})
@@ -35,7 +35,7 @@ const duration=Math.max(14,route.length*.095)
 const path='M'+route.join(' L')
 const date=d=>d.date.split('-').reverse().join('/')
 const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="960" height="298" viewBox="0 0 960 298">
-<title>Atividade de Berkhz · ${date(days[0])} a ${date(days.at(-1))}</title>
+<title>Atividade de khrawk · ${date(days[0])} a ${date(days.at(-1))}</title>
 <rect width="960" height="298" rx="18" fill="#0c1426"/>
 <g font-family="Arial,sans-serif" fill="#eff6ff">
 ${stats.map(([label,n],i)=>`<text x="${28+i*186}" y="49" font-size="30" font-weight="bold">${n}</text><text x="${28+i*186}" y="74" font-size="16" fill="#afc2da">${label}</text>`).join('')}
