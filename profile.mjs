@@ -3,7 +3,7 @@ const response = await fetch('https://api.github.com/graphql', {
   method:'POST',
   headers:{Authorization:'Bearer '+process.env.GH_TOKEN,'Content-Type':'application/json'},
   body:JSON.stringify({query:`query { user(login:"Berkhz") { contributionsCollection {
-    totalCommitContributions totalPullRequestContributions totalIssuesContributions totalPullRequestReviewContributions
+    totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions
     contributionCalendar { totalContributions weeks { contributionDays { date weekday contributionCount contributionLevel } } }
   } } }`})
 })
