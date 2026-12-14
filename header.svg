@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226">
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#0c1426"/><stop offset="1" stop-color="#112b40"/></linearGradient>
+<linearGradient id="layer" x2=".9" y2="1"><stop stop-color="#36dec0"/><stop offset="1" stop-color="#135578"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#4be1d1" opacity=".22"/></pattern>
+</defs>
+<rect width="960" height="226" rx="18" fill="url(#bg)"/>
+<rect x="515" width="445" height="226" rx="18" fill="url(#dots)"/>
+<g fill="none" stroke="#38838b" stroke-width="1.5"><path d="M520 66h86l114 57m-150 71 105-53m135-53 100-50h50M813 137l102 51h45"/><circle cx="520" cy="66" r="4"/><circle cx="570" cy="194" r="4"/></g>
+<g transform="translate(763 71)" stroke-linejoin="round">
+<g transform="translate(0 64)"><path d="M-105 0v12L0 65l105-53V0" fill="#0b263c" stroke="#299aab"/><path d="M0-53 105 0 0 53-105 0Z" stroke="#62f5ce" stroke-width="2" fill="#16445d"/><circle cx="78" cy="20" r="2.5" fill="#ffae57"/></g><g transform="translate(0 32)"><path d="M-105 0v12L0 65l105-53V0" fill="#0b263c" stroke="#299aab"/><path d="M0-53 105 0 0 53-105 0Z" stroke="#62f5ce" stroke-width="2" fill="#16445d"/><circle cx="78" cy="20" r="2.5" fill="#ffae57"/></g><g transform="translate(0 0)"><path d="M-105 0v12L0 65l105-53V0" fill="#0b263c" stroke="#299aab"/><path d="M0-53 105 0 0 53-105 0Z" stroke="#62f5ce" stroke-width="2" fill="url(#layer)"/><circle cx="78" cy="20" r="2.5" fill="#ffae57"/></g>
+<path d="M-24-13-50 0-24 13M24-13 50 0 24 13M12-20-12 20" stroke="#efffff" fill="none" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g font-family="Arial,sans-serif">
+<text x="40" y="50" fill="#62f5ce" font-family="monospace" font-size="16" letter-spacing="3">@BERKHZ</text>
+<text x="37" y="118" fill="#f1f6ff" font-weight="700" font-size="59" letter-spacing="-2">Kauan Bertalha<tspan fill="#ffae57">.</tspan></text>
+<text x="40" y="164" fill="#c5d8ec" font-size="23">Software Engineer  ·  C# &amp; .NET</text>
+<path d="M40 192h65" stroke="#62f5ce" stroke-width="4"/>
+</g></svg>
